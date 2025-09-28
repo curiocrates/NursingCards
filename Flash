@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nursing Meds Flashcards</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    color: #005b96;
+  }
+  .card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .card:hover {
+    transform: scale(1.02);
+  }
+  .question {
+    font-size: 1.1em;
+  }
+  .answer {
+    display: none;
+    color: #007700;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1em;
+  }
+</style>
+</head>
+<body>
+<h1>Nursing Meds Flashcards</h1>
+
+<div class="card" onclick="this.querySelector('.answer').style.display='block'">
+  <div class="question">___, ___, ___, ___, and ___ are examples of ACE inhibitors.</div>
+  <div class="answer">Benazepril, Enalapril, Lisinopril, Quinapril, Ramipril</div>
+</div>
+
+<div class="card" onclick="this.querySelector('.answer').style.display='block'">
+  <div class="question">ACE inhibitors can be recognized by the suffix ___</div>
+  <div class="answer">-pril</div>
+</div>
+
+<div class="card" onclick="this.querySelector('.answer').style.display='block'">
+  <div class="question">A common side effect of ___ is a persistent dry cough.</div>
+  <div class="answer">Lisinopril</div>
+</div>
+
+<div class="card" onclick="this.querySelector('.answer').style.display='block'">
+  <div class="question">___, ___, ___, ___, and ___ are examples of beta blockers.</div>
+  <div class="answer">Metoprolol, Propranolol, Atenolol, Carvedilol, Nadolol</div>
+</div>
+
+<div class="card" onclick="this.querySelector('.answer').style.display='block'">
+  <div class="question">Beta blockers can be recognized by the suffix ___</div>
+  <div class="answer">-lol</div>
+</div>
+
+<div class="card" onclick="this.querySelector('.answer').style.display='block'">
+  <div class="question">Beta blockers decrease ___ and ___</div>
+  <div class="answer">Heart rate; Blood pressure</div>
+</div>
+
+</body>
+</html>
